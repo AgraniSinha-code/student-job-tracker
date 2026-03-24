@@ -1,0 +1,109 @@
+# 🚀 Student Job Tracker
+
+🔥 This project demonstrates my ability to build full-stack applications using Flask with real-world use cases.
+
+---
+
+## 📌 Overview
+
+Student Job Tracker is a web-based application that helps students manage and track their job applications in one place. It allows users to monitor their application progress and visualize data through a dashboard.
+
+---
+
+## 🔍 Features
+
+* ➕ Add new job applications
+* ✏️ Edit job details
+* ❌ Delete job entries
+* 📊 Dashboard with graphical representation
+* 📋 Job list in table format
+* 🎯 Track application status (Applied, Interview, Selected, Rejected)
+
+---
+
+## 🛠️ Tech Stack
+
+* **Backend:** Python (Flask)
+* **Frontend:** HTML, CSS, Bootstrap
+* **Database:** SQLite
+* **Charts:** Chart.js
+
+---
+
+## 📁 Project Structure
+
+```
+student-job-tracker/
+│── app.py
+│── jobs.db
+│
+└── templates/
+    │── index.html
+    │── dashboard.html
+    │── add_job.html
+    │── edit_job.html
+```
+
+---
+
+## ▶️ How to Run
+
+1. Clone the repository
+
+```
+git clone https://github.com/AgraniSinha-code/student-job-tracker.git
+```
+
+2. Go to project folder
+
+```
+cd student-job-tracker
+```
+
+3. Install dependencies
+
+```
+pip install flask
+```
+
+4. Run the application
+
+```
+python app.py
+```
+
+5. Open in browser
+
+```
+http://127.0.0.1:5000/
+```
+
+
+## 💡 What I Learned
+
+* Building full-stack applications using Flask
+* Performing CRUD operations
+* Working with SQLite database
+* Creating dashboards using Chart.js
+* Designing responsive UI with Bootstrap
+
+---
+
+## 🚀 Future Improvements
+
+* 🔐 User Login & Authentication
+* 🔍 Search & Filter functionality
+* ☁️ Cloud Deployment
+* 📱 Better UI/UX
+
+---
+
+## 👩‍💻 About Me
+
+I am an aspiring software developer currently focusing on improving my skills by building real-world projects. I am actively preparing for placements and exploring full-stack development.
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!

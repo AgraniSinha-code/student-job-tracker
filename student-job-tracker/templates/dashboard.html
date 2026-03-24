@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            background: #121212;
+            color: white;
+        }
+        .card {
+            background: #1e1e1e;
+            padding: 20px;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+    <h2 class="text-center mb-4">📊 Job Dashboard</h2>
+
+    <div class="text-end mb-3">
+        <a href="/add" class="btn btn-light">+ Add Job</a>
+    </div>
+
+    <canvas id="chart"></canvas>
+
+    <table class="table table-dark table-bordered text-center mt-4">
+        <tr>
+            <th>ID</th>
+            <th>Company</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+
+        {% for job in jobs %}
+        <tr>
+            <td>{{job[0]}}</td>
+            <td>{{job[1]}}</td>
+            <td>{{job[2]}}</td>
+            <td>{{job[3]}}</td>
+            <td>
+                <a href="/edit/{{job[0]}}" class="btn btn-warning btn-sm">Edit</a>
+                <a href="/delete/{{job[0]}}" class="btn btn-danger btn-sm">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</div>
+
+<script>
+new Chart(document.getElementById('chart'), {
+    type: 'bar',
+    data: {
+        labels: ['Applied', 'Interview', 'Selected', 'Rejected'],
+        datasets: [{
+            label: 'Jobs',
+            data: [{{applied}}, {{interview}}, {{selected}}, {{rejected}}]
+        }]
+    }
+});
+</script>
+
+</body>
+</html>
